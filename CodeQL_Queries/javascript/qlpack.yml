@@ -1,0 +1,5 @@
+name: codeql-demos-javascript
+version: 0.0.0
+dependencies:
+  codeql/javascript-all: 0.3.0
+
